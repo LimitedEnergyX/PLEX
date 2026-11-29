@@ -21,8 +21,8 @@ Limited Energy eXperts (LEX) is the professional engineering brand and technical
 - [About](https://limitedenergy.net/about): Engineering background, military service, BICSI credentials, and professional profile for Shawn C. Tovey, RCDD.
 - [Work](https://limitedenergy.net/work): Engineering projects: PLEX, The Estimator, Purple Rainmaker (local network security awareness), VolTex (local-first multi-agent AI consensus platform, built in Texas. A volley of intelligence, human approved.), and the home automation and inference stack.
 - [Writing](https://limitedenergy.net/writing): Technical resources, design guides, engineering articles, checklists, and standards references for the Division 27 and 28 community. In development.
-- [PLEX: Power Load EXaminer](https://limitedenergy.net/plex): Free web-based load sizing tool for telecom rooms and equipment rooms. Calculates UPS, generator, PoE, and cooling loads for Division 27/28 coordination. Version 2.71. No login required, runs entirely in the browser.
-- [The Estimator](https://limitedenergy.net/estimate): Free web-based job estimation tool for Division 27/28 limited energy work. Schedule-driven crew sizing, BICSI-coded scope, federal/California overtime math, local/remote cost variants. Version 1.25. No login required, runs entirely in the browser.
+- [PLEX: Power Load EXaminer](https://limitedenergy.net/plex): Free web-based load sizing tool for telecom rooms and equipment rooms. Calculates UPS, generator, PoE, and cooling loads for Division 27/28 coordination. Version 2.75. No login required, runs entirely in the browser.
+- [The Estimator](https://limitedenergy.net/estimate): Free web-based job estimation tool for Division 27/28 limited energy work. Schedule-driven crew sizing, BICSI-coded scope, federal/California overtime math, local/remote cost variants. Version 1.31. No login required, runs entirely in the browser.
 - [Home Automation](https://limitedenergy.net/home-automation): Local-first home automation stack: Home Assistant, Docker, Grafana, Ollama, and private inference. No cloud subscriptions, no vendor lock-in.
 
 ## Key Facts
