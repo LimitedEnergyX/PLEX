@@ -6,7 +6,7 @@ PLEX helps you size telecom room and equipment room infrastructure — power, UP
 
 [![Live Tool](https://img.shields.io/badge/Live%20Tool-limitedenergy.net%2Fplex-red?style=flat-square)](https://limitedenergy.net/plex)
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.51-gray?style=flat-square)](site/plex.html)
+[![Version](https://img.shields.io/badge/Version-2.75-gray?style=flat-square)](site/plex.html)
 
 ---
 
